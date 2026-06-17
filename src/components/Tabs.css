@@ -1,0 +1,27 @@
+.tabs {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.tabs__button {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.tabs__button:hover,
+.tabs__button:focus-visible {
+  outline: none;
+  color: #111827;
+}
+
+.tabs__button--active {
+  color: #ff6b00;
+}

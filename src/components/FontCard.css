@@ -1,0 +1,117 @@
+.font-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 22px;
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.98);
+  cursor: pointer;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.font-card--large {
+  flex-direction: column;
+  min-height: 320px;
+}
+
+.font-card--small {
+  flex-direction: row;
+  min-height: 120px;
+}
+
+.font-card:hover,
+.font-card:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 34px rgba(15, 23, 42, 0.12);
+}
+
+.font-card--selected {
+  box-shadow: 0 20px 38px rgba(17, 24, 39, 0.16);
+}
+
+.font-card__badge {
+  position: relative;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  color: #ffffff;
+  font-weight: 800;
+  overflow: hidden;
+  box-sizing: border-box;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.font-card__badge--large {
+  width: 120px;
+  height: 120px;
+  min-width: 120px;
+  min-height: 120px;
+  font-size: 3rem;
+}
+
+.font-card__badge--small {
+  width: 72px;
+  height: 72px;
+  min-width: 72px;
+  min-height: 72px;
+  flex: 0 0 auto;
+  font-size: 1.25rem;
+}
+
+.font-card__letter {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  opacity: 0.25;
+  font-size: 1em;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.9);
+  transition: font-size 0.5s ease, opacity 0.5s ease, transform 0.5s ease;
+}
+
+.font-card__content-large {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  align-items: center;
+  text-align: center;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.font-card__label-row,
+.font-card__details {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+}
+
+.font-card__label {
+  color: rgba(17, 24, 39, 0.65);
+  font-size: 16px;
+  line-height: 1.6;
+  flex: 1 1 0;
+  min-width: 0;
+  transition: all 0.4s ease-in-out;
+  display: inline-block;
+}
+
+.font-card__label::before {
+  content: "•";
+  display: inline-block;
+  margin-right: 8px;
+  color: #94a3b8;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.font-card--large .font-card__details {
+  display: none;
+}
+
+.font-card--small .font-card__content-large {
+  display: none;
+}

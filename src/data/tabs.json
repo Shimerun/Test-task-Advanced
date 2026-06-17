@@ -1,0 +1,12 @@
+[
+  {
+    "id": 101,
+    "label": "My Fonts",
+    "content_endpoint": "fonts_a"
+  },
+  {
+    "id": 102,
+    "label": "Buy Fonts",
+    "content_endpoint": "fonts_b"
+  }
+]
